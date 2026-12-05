@@ -2,7 +2,7 @@ class Solution {
     public String resultingString(String s) {
         Stack<Integer> st = new Stack<>();
 
-        for(int i = 0; i < s.length(); i++){
+        for(int i=0; i<s.length(); i++){
             int a = (int)(s.charAt(i));
             if(!st.isEmpty() && (s.charAt(i)=='a' && st.peek()==122 || s.charAt(i)=='z' && st.peek()==97)){
                 st.pop();

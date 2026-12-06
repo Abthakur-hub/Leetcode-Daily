@@ -522,6 +522,7 @@ This repository serves as:
 | ------- | ------- |
 | [0155-min-stack](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0155-min-stack/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0933-number-of-recent-calls](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0933-number-of-recent-calls/) | Easy |
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -534,5 +535,10 @@ This repository serves as:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0933-number-of-recent-calls](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0933-number-of-recent-calls/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0933-number-of-recent-calls](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0933-number-of-recent-calls/) | Easy |
 <!---LeetCode Topics End-->

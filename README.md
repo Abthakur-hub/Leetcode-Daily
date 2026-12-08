@@ -367,6 +367,7 @@ This repository serves as:
 | [0084-largest-rectangle-in-histogram](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0155-min-stack/) | Medium |
+| [0225-implement-stack-using-queues](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0503-next-greater-element-ii/) | Medium |
@@ -528,6 +529,7 @@ This repository serves as:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0155-min-stack](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0155-min-stack/) | Medium |
+| [0225-implement-stack-using-queues](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0933-number-of-recent-calls](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0933-number-of-recent-calls/) | Easy |
 ## Range Minimum/Maximum Query
@@ -541,6 +543,7 @@ This repository serves as:
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0933-number-of-recent-calls](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0933-number-of-recent-calls/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |

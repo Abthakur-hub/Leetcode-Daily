@@ -159,6 +159,7 @@ This repository serves as:
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
+| [2256-minimum-average-difference](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2256-minimum-average-difference/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -326,6 +327,7 @@ This repository serves as:
 | [0209-minimum-size-subarray-sum](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1140-stone-game-ii](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/1140-stone-game-ii/) | Medium |
+| [2256-minimum-average-difference](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2256-minimum-average-difference/) | Medium |
 | [3312-sorted-gcd-pair-queries](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3903-smallest-stable-index-i](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3904-smallest-stable-index-ii/) | Medium |

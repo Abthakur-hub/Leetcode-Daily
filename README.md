@@ -160,6 +160,7 @@ This repository serves as:
 | [2149-rearrange-array-elements-by-sign](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2256-minimum-average-difference](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2256-minimum-average-difference/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -286,6 +287,7 @@ This repository serves as:
 | [0890-find-and-replace-pattern](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0890-find-and-replace-pattern/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
@@ -348,6 +350,7 @@ This repository serves as:
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
+| [2301-match-substring-after-replacement](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2390-removing-stars-from-a-string](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
@@ -555,4 +558,8 @@ This repository serves as:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2301-match-substring-after-replacement](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2301-match-substring-after-replacement/) | Hard |
 <!---LeetCode Topics End-->

@@ -583,4 +583,8 @@ This repository serves as:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0322-coin-change](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0322-coin-change/) | Medium |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0196-delete-duplicate-emails](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0196-delete-duplicate-emails/) | Easy |
 <!---LeetCode Topics End-->

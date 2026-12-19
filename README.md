@@ -154,6 +154,7 @@ This repository serves as:
 | [1406-stone-game-iii](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/1406-stone-game-iii/) | Hard |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2029-stone-game-ix](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2029-stone-game-ix/) | Medium |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
@@ -261,6 +262,7 @@ This repository serves as:
 | [0031-next-permutation](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0031-next-permutation/) | Medium |
 | [0283-move-zeroes](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0283-move-zeroes/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
@@ -360,6 +362,7 @@ This repository serves as:
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1927-sum-game](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/1927-sum-game/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |

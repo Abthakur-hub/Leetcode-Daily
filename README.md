@@ -231,6 +231,7 @@ This repository serves as:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0319-bulb-switcher](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0319-bulb-switcher/) | Medium |
 | [0486-predict-the-winner](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0486-predict-the-winner/) | Medium |
 | [0507-perfect-number](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0507-perfect-number/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
@@ -604,4 +605,8 @@ This repository serves as:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0196-delete-duplicate-emails](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0196-delete-duplicate-emails/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->

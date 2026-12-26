@@ -186,6 +186,7 @@ This repository serves as:
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
@@ -216,6 +217,7 @@ This repository serves as:
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -284,6 +286,7 @@ This repository serves as:
 | [3360-stone-removal-game](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
@@ -317,6 +320,7 @@ This repository serves as:
 | [3718-smallest-missing-multiple-of-k](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3731-find-missing-elements](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3731-find-missing-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |

@@ -260,6 +260,7 @@ This repository serves as:
 | [3870-count-commas-in-range](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3870-count-commas-in-range/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3894-traffic-signal-color/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -288,6 +289,7 @@ This repository serves as:
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3894-traffic-signal-color/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -390,6 +392,7 @@ This repository serves as:
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Stack
 | Problem Name | Difficulty |

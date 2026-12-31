@@ -515,6 +515,7 @@ This repository serves as:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0110-balanced-binary-tree](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0112-path-sum/) | Easy |
 | [3310-remove-methods-from-project](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3310-remove-methods-from-project/) | Medium |
 ## Breadth-First Search
@@ -629,10 +630,12 @@ This repository serves as:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0110-balanced-binary-tree](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0112-path-sum/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0110-balanced-binary-tree](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0112-path-sum/) | Easy |
 <!---LeetCode Topics End-->

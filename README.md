@@ -517,6 +517,7 @@ This repository serves as:
 | [0104-maximum-depth-of-binary-tree](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0112-path-sum/) | Easy |
+| [0543-diameter-of-binary-tree](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [3310-remove-methods-from-project](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3310-remove-methods-from-project/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -632,10 +633,16 @@ This repository serves as:
 | [0104-maximum-depth-of-binary-tree](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0112-path-sum/) | Easy |
+| [0543-diameter-of-binary-tree](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0543-diameter-of-binary-tree/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0112-path-sum/) | Easy |
+| [0543-diameter-of-binary-tree](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0543-diameter-of-binary-tree/) | Easy |
+## DP on Trees
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0543-diameter-of-binary-tree/) | Easy |
 <!---LeetCode Topics End-->

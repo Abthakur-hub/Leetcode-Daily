@@ -526,6 +526,7 @@ This repository serves as:
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [3310-remove-methods-from-project](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/3310-remove-methods-from-project/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |

@@ -330,6 +330,7 @@ This repository serves as:
 | ------- | ------- |
 | [0162-find-peak-element](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0162-find-peak-element/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0278-first-bad-version](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0278-first-bad-version/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -645,4 +646,8 @@ This repository serves as:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0543-diameter-of-binary-tree/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Abthakur-hub/Leetcode-Daily/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
